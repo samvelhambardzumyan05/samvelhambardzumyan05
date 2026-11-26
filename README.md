@@ -1,16 +1,13 @@
-## Hi there 👋
+### Hi, I'm Samvel 👋
 
-<!--
-**samvelhambardzumyan05/samvelhambardzumyan05** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Junior full-stack developer from Yerevan. I build web apps with **React** and **Node.js**, and I'm a final-year Informatics and Applied Mathematics student at the National Polytechnic University of Armenia (graduating May 2027).
 
-Here are some ideas to get you started:
+**Featured projects**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- 🎮 [Online Memory Card Game](https://github.com/samvelhambardzumyan05/memory-game): real-time two-player game with React, Zustand, Socket.io and Express
+- 🌦️ [Weather App](https://github.com/samvelhambardzumyan05/Weather-App): current weather and 5-day forecast with React and the OpenWeatherMap API
+- 📈 [Graph Connectivity & Network Reliability](https://github.com/samvelhambardzumyan05/thesis-graph-reliability): my bachelor's thesis, graph algorithms and Monte Carlo simulation in Python
+
+**Tech:** JavaScript · React · Node.js · Express · Socket.io · MySQL · HTML/CSS · Python · Git
+
+**Contact:** [Portfolio](https://portfolio-samvel-hambardzumyan.netlify.app) · [LinkedIn](https://www.linkedin.com/in/samvel-hambardzumyan-349266222) · samvelhambr@gmail.com
